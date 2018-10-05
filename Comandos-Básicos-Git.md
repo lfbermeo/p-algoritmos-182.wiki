@@ -1,5 +1,5 @@
-git clone
-git add
-git commit -a -m "mensaje"
-git push
+1. git clone
+2. git add
+3. git commit -a -m "mensaje"
+4. git push
 [git pull]
