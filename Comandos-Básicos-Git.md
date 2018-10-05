@@ -2,4 +2,4 @@
 2. git add
 3. git commit -a -m "mensaje"
 4. git push
-[git pull]
+5. [git pull]
